@@ -1,5 +1,4 @@
-![Dashboard](dashboard.png)
-![Decomposition](decomposition.png)
+
 # ✈ Air Passenger Forecasting Project
 ### By Ragul | Generative AI Engineer
 
